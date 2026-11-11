@@ -1,0 +1,61 @@
+.hero {
+  background-color: #f6e9e8;
+  text-align: center;
+  padding: 100px 40px;
+}
+
+.hero-label {
+  color: #772d40;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  color: #772d40;
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 5vw, 72px);
+  font-weight: normal;
+  margin: 24px 0;
+}
+
+.hero-description {
+  color: #772d40;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+.hero-search {
+  display: flex;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.hero-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid #772d40;
+  background: white;
+}
+
+.hero-search button {
+  padding: 18px 24px;
+  background: #772d40;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 60px 20px;
+  }
+  
+  .hero-search {
+    flex-direction: column;
+  }
+
+  .hero-search button {
+    width: 100%;
+  }
+}

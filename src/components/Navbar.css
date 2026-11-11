@@ -1,0 +1,25 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 48px;
+  background-color: #f6e9e8;
+}
+
+.navbar-logo {
+  color: #772d40;
+  font-size: 26px;
+  letter-spacing: 2px;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 32px;
+}
+
+.navbar-links a {
+  color: #772d40;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
