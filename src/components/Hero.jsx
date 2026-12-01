@@ -1,9 +1,6 @@
 import './Hero.css'
-import { useState } from 'react'
 
-
-function Hero(){
-    const [stylePrompt, setStylePrompt] = useState('')
+function Hero({ stylePrompt, onPromptChange, onDecode, inputRef }) {
 
     function handleDecode() {
         console.log('Decode button clicked')
@@ -13,6 +10,7 @@ function Hero(){
             return
         }
         alert(`Finding looks for: ${stylePrompt}`)
+        onDecode()
     }
     
     return (
@@ -28,8 +26,10 @@ function Hero(){
             <div className="hero-search">
                 <input
                     type="text"
+                    ref={inputRef}
                     value={stylePrompt}
-                    onChange={(event) => setStylePrompt(event.target.value)}
+                    onChange={(event) => onPromptChange(event.target.value)}
+                    aria-label="Describe your occasion, mood, or aesthetic"
                     placeholder="Describe your occasion, mood, or aesthetic..."
                 />
                 <button type="button" onClick={handleDecode}>
